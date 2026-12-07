@@ -2071,6 +2071,51 @@ Center only the first reference-layout-section
   display: block;
 }
 
+/* Home - Portfolio filter ------------------------ */
+#portfolio .title.has-filter {
+  padding-bottom: 40px;
+}
+
+#portfolio .portfolio-filter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding: 0 20px 60px;
+}
+
+#portfolio .portfolio-filter-btn {
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  padding: 2px 0;
+  font-size: 20px;
+  font-weight: var(--weight-mid);
+  color: #969490;
+  cursor: pointer;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+#portfolio .portfolio-filter-btn:hover {
+  color: #FF6E84;
+}
+
+#portfolio .portfolio-filter-btn.is-active {
+  color: #A67958;
+  border-bottom-color: #A67958;
+}
+
+#portfolio .portfolio-filter-sep {
+  color: #DDD7C9;
+  font-size: 20px;
+}
+
+#portfolio .home-portfolios-container > a.is-filtered-out {
+  display: none;
+}
+
+
 /* ------------------------------------------------------- For Laptop (1440) ------------------------------------------------------- */
 @media only screen and (max-width: 1459px){
 
@@ -2703,6 +2748,15 @@ Center only the first reference-layout-section
   .emission-comparison .ai-item img {
     height: 450px;
   }
+
+  #portfolio .portfolio-filter {
+    padding-bottom: 40px;
+  }
+
+  #portfolio .portfolio-filter-btn,
+  #portfolio .portfolio-filter-sep {
+    font-size: 18px;
+  }
   
   /* --------------------------------- NYC BLOG --------------------------------- */
   /* Blog Content */
@@ -3231,7 +3285,21 @@ Center only the first reference-layout-section
   .reference-images-row.center-video {
     align-items: center;
   }
+
+  #portfolio .portfolio-filter {
+  flex-direction: column;
+  gap: 6px;
+  }
+
+  #portfolio .portfolio-filter-sep {
+    display: none;
+  }
+
+  #portfolio .portfolio-filter-btn {
+    font-size: 16px;
+  }
 }
+
 
 /* ------------------------------------------------------- 375 ------------------------------------------------------- */
 

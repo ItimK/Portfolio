@@ -156,6 +156,42 @@ document.addEventListener('keydown', function(e) {
     if (e.key === 'Escape') closePosterLightbox();
 });
 
+// --------------------- Home Portfolio Filter ---------------------
+
+document.addEventListener('DOMContentLoaded', function () {
+  const section = document.getElementById('portfolio');
+  if (!section) return;
+
+  const buttons = section.querySelectorAll('.portfolio-filter-btn');
+  const cards = section.querySelectorAll('.home-portfolios-container > a');
+  if (!buttons.length || !cards.length) return;
+
+  function applyFilter(filter) {
+    cards.forEach(card => {
+      const cats = (card.dataset.category || '').split(/\s+/);
+      const show = filter === 'all' || cats.includes(filter);
+      card.classList.toggle('is-filtered-out', !show);
+
+      // Pause hidden videos so they don't keep decoding in the background
+      const video = card.querySelector('video');
+      if (video) {
+        if (show) video.play().catch(() => {});
+        else video.pause();
+      }
+    });
+
+    buttons.forEach(btn => {
+      const active = btn.dataset.filter === filter;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-selected', active);
+    });
+  }
+
+  buttons.forEach(btn =>
+    btn.addEventListener('click', () => applyFilter(btn.dataset.filter))
+  );
+});
+
 
 
 

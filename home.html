@@ -79,21 +79,31 @@
     </div>
 <!-- ----------------------------------------- Portfolio ----------------------------------------- -->
     <section id="portfolio">
-        <div class="title">
+        <div class="title has-filter">
             <h3><a href="Portfolio.html">Portfolio</a></h3>
         </div>
-    
+
+        <div class="portfolio-filter" role="tablist" aria-label="Portfolio categories">
+            <button type="button" class="portfolio-filter-btn" role="tab" data-filter="look-dev" aria-selected="false">Look Development/Lighting/Compositing</button>
+            <span class="portfolio-filter-sep" aria-hidden="true">|</span>
+            <button type="button" class="portfolio-filter-btn" role="tab" data-filter="procedural-fx" aria-selected="false">Procedural/FX</button>
+            <span class="portfolio-filter-sep" aria-hidden="true">|</span>
+            <button type="button" class="portfolio-filter-btn" role="tab" data-filter="technical" aria-selected="false">Coding/Technical</button>
+            <span class="portfolio-filter-sep" aria-hidden="true">|</span>
+            <button type="button" class="portfolio-filter-btn is-active" role="tab" data-filter="all" aria-selected="true">All</button>
+        </div>
+
         <div class="home-portfolios-container">
-            <a href="SplatGarden.html">
+            <a href="SplatGarden.html" data-category="technical">
                 <div class="portfolio">
                     <video class="img" autoplay muted loop playsinline src="https://pub-e1b6174ab96b483fac33c4dd503ce079.r2.dev/S26_VFX735/SplatGarden_Teaser_Big.mp4"></video>
                     <div class="portfolio-text">
                         <h4 class="portfolio-title">Splat Garden</h4>
-                        <p class="portfolio-content">Real-Time, Interactive Gaussian Splat Porfolio Showcase</p>
+                        <p class="portfolio-content">Real-Time, Interactive Gaussian Splat Portfolio Showcase</p>
                     </div>
                 </div>
             </a>
-            <a href="eufyMake.html">
+            <a href="eufyMake.html" data-category="procedural-fx">
                 <div class="portfolio">
                     <video class="img" autoplay muted loop playsinline src="https://pub-e1b6174ab96b483fac33c4dd503ce079.r2.dev/W26_SANM560/W26_SANM560_W10_Cover.mp4"></video>
                     <div class="portfolio-text">
@@ -102,7 +112,7 @@
                     </div>
                 </div>
             </a>
-            <a href="marble-temple.html">
+            <a href="marble-temple.html" data-category="procedural-fx">
                 <div class="portfolio">
                     <video class="img" autoplay muted loop playsinline src="https://pub-e1b6174ab96b483fac33c4dd503ce079.r2.dev/TheMarbleTemple.mp4"></video>
                     <div class="portfolio-text">
@@ -111,7 +121,7 @@
                     </div>
                 </div>
             </a>
-            <a href="chocolate-shop.html">
+            <a href="chocolate-shop.html" data-category="procedural-fx">
                 <div class="portfolio">
                     <img class="img" src="Photos/ChocolateShop.jpg" alt="">
                     <div class="portfolio-text">
@@ -120,7 +130,7 @@
                     </div>
                 </div>
             </a>
-            <a href="waterdrop-automaton.html">
+            <a href="waterdrop-automaton.html" data-category="procedural-fx">
                 <div class="portfolio">
                     <video class="img" autoplay muted loop playsinline src="https://pub-e1b6174ab96b483fac33c4dd503ce079.r2.dev/WaterDropAutomaton.mp4"></video>
                     <div class="portfolio-text">
@@ -129,7 +139,7 @@
                     </div>
                 </div>
             </a>
-            <a href="Match-tone.html">
+            <a href="Match-tone.html" data-category="look-dev">
                 <div class="portfolio">
                     <video class="img" autoplay muted loop playsinline src="https://pub-e1b6174ab96b483fac33c4dd503ce079.r2.dev/MatchTone_Cover.mp4"></video>
                     <div class="portfolio-text">
@@ -138,7 +148,7 @@
                     </div>
                 </div>
             </a>
-            <a href="SU-57.html">
+            <a href="SU-57.html" data-category="look-dev">
                 <div class="portfolio">
                     <video class="img" autoplay muted loop playsinline src="https://pub-e1b6174ab96b483fac33c4dd503ce079.r2.dev/SU-57_Cover.mp4"></video>
                     <div class="portfolio-text">
@@ -147,7 +157,7 @@
                     </div>
                 </div>
             </a>
-            <a href="match-to-live-action.html">
+            <a href="match-to-live-action.html" data-category="look-dev">
                 <div class="portfolio">
                     <video class="img" autoplay muted loop playsinline src="https://pub-e1b6174ab96b483fac33c4dd503ce079.r2.dev/MatchToLiveAction_Cover.mp4"></video>
                     <div class="portfolio-text">
@@ -156,7 +166,7 @@
                     </div>
                 </div>
             </a>
-            <a href="ai-style-transfer.html">
+            <a href="ai-style-transfer.html" data-category="technical">
                 <div class="portfolio">
                     <video class="img" autoplay muted loop playsinline src="https://pub-e1b6174ab96b483fac33c4dd503ce079.r2.dev/StyleTransfer_Demo.mp4"></video>
                     <div class="portfolio-text">
@@ -165,7 +175,7 @@
                     </div>
                 </div>
             </a>
-            <a href="winterScatter-tool.html">
+            <a href="winterScatter-tool.html" data-category="technical">
                 <div class="portfolio">
                     <video class="img" autoplay muted loop playsinline src="https://pub-e1b6174ab96b483fac33c4dd503ce079.r2.dev/WinterScatterTool.mp4"></video>
                     <div class="portfolio-text">
@@ -174,7 +184,7 @@
                     </div>
                 </div>
             </a>
-            <a href="arnold-settings-capture.html">
+            <a href="arnold-settings-capture.html" data-category="technical">
                 <div class="portfolio">
                     <video class="img" autoplay muted loop playsinline src="https://pub-e1b6174ab96b483fac33c4dd503ce079.r2.dev/ArnoldSettingCapture_Demo.mp4"></video>
                     <div class="portfolio-text">
@@ -182,8 +192,8 @@
                         <p class="portfolio-content">Maya-Arnold Tool with Python</p>
                     </div>
                 </div>
-            </a>    
-            <a href="silent-helper.html">
+            </a>
+            <a href="silent-helper.html" data-category="look-dev">
                 <div class="portfolio">
                     <video class="img" autoplay muted loop playsinline src="https://pub-e1b6174ab96b483fac33c4dd503ce079.r2.dev/SilentHelper.mp4"></video>
                     <div class="portfolio-text">
@@ -192,7 +202,7 @@
                     </div>
                 </div>
             </a>
-            <a href="woodland-grave.html">
+            <a href="woodland-grave.html" data-category="look-dev">
                 <div class="portfolio">
                     <video class="img" autoplay muted loop playsinline src="https://pub-e1b6174ab96b483fac33c4dd503ce079.r2.dev/WoodlandGrave.mp4"></video>
                     <div class="portfolio-text">
@@ -200,9 +210,10 @@
                         <p class="portfolio-content">Photogrammetry</p>
                     </div>
                 </div>
-            </a>                                 
+            </a>
         </div>
     </section>
+
 </body>
 
 <!-- -------------------------- Add to every page -------------------------- -->
