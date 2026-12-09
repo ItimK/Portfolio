@@ -1271,6 +1271,177 @@ footer{
     border-radius: 4px;
 }
 
+/* Reference image + generic lightbox ------------------------ */
+.ref-image {
+  padding-bottom: 30px;
+}
+
+.ref-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  cursor: zoom-in;
+  transition: opacity 0.3s ease;
+}
+
+.ref-image img:hover {
+  opacity: 0.85;
+}
+
+.ref-image img + img {
+  margin-top: 15px;
+}
+
+#image-lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.9);
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+  cursor: zoom-out;
+}
+
+#image-lightbox.active {
+  display: flex;
+}
+
+#image-lightbox img {
+  max-width: 90vw;
+  max-height: 90vh;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+/* Hero carousel (Wolf Grooming "Final Result") ------------------------ */
+.hero-carousel {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9; /* change if renders aren't 16:9 */
+  overflow: hidden;
+  border-radius: 8px;
+  background: #000;
+}
+
+.hero-carousel .carousel-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+.hero-carousel .carousel-slide.is-active {
+  opacity: 1;
+}
+
+.hero-carousel .carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.45);
+  color: #DDD7C9;
+  font-size: 18px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.3s ease, background-color 0.3s ease;
+}
+
+.hero-carousel .carousel-prev { left: 16px; }
+.hero-carousel .carousel-next { right: 16px; }
+
+.hero-carousel .carousel-fullscreen {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  z-index: 3;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.45);
+  color: #DDD7C9;
+  font-size: 16px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.3s ease, background-color 0.3s ease;
+}
+
+.hero-carousel:hover .carousel-arrow,
+.hero-carousel:focus-within .carousel-arrow,
+.hero-carousel:hover .carousel-fullscreen,
+.hero-carousel:focus-within .carousel-fullscreen {
+  opacity: 1;
+}
+
+.hero-carousel .carousel-arrow:hover,
+.hero-carousel .carousel-fullscreen:hover {
+  background-color: #5B4532;
+}
+
+/* Expand / compress icon swap */
+.hero-carousel .fs-exit { display: none; }
+.hero-carousel.is-full .fs-enter { display: none; }
+.hero-carousel.is-full .fs-exit { display: inline-block; }
+
+/* Fullscreen state: show the whole image, no cropping */
+.hero-carousel.is-full {
+  aspect-ratio: auto;
+  border-radius: 0;
+}
+
+.hero-carousel.is-full .carousel-slide {
+  object-fit: contain;
+}
+
+/* Fallback for browsers without the Fullscreen API (iPhone Safari) */
+.hero-carousel.is-fallback-full {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10000;
+}
+
+html.carousel-lock {
+  overflow: hidden;
+}
+
+.hero-carousel .carousel-dots {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  gap: 10px;
+}
+
+.hero-carousel .carousel-dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.hero-carousel .carousel-dot.is-active {
+  background: #FF6E84;
+  transform: scale(1.3);
+}
+
 #download-resume-container.work-info-btn {
   padding-top: 0px;
   justify-content: flex-start;
@@ -2627,6 +2798,12 @@ Center only the first reference-layout-section
   .reference-images-row.center-download {
     align-items: center;
   }
+
+  /* Hero carousel: no hover on touch screens, keep controls visible */
+  .hero-carousel .carousel-arrow,
+  .hero-carousel .carousel-fullscreen {
+    opacity: 1;
+  }
 }
 
 /* ------------------------------------------------------- For Ipad (768) ------------------------------------------------------- */
@@ -3297,6 +3474,34 @@ Center only the first reference-layout-section
 
   #portfolio .portfolio-filter-btn {
     font-size: 16px;
+  }
+
+  /* Hero carousel */
+  .hero-carousel .carousel-arrow {
+    width: 34px;
+    height: 34px;
+    font-size: 14px;
+  }
+
+  .hero-carousel .carousel-prev { left: 8px; }
+  .hero-carousel .carousel-next { right: 8px; }
+
+  .hero-carousel .carousel-fullscreen {
+    bottom: 8px;
+    right: 8px;
+    width: 32px;
+    height: 32px;
+    font-size: 13px;
+  }
+
+  .hero-carousel .carousel-dots {
+    bottom: 10px;
+    gap: 8px;
+  }
+
+  .hero-carousel .carousel-dot {
+    width: 8px;
+    height: 8px;
   }
 }
 

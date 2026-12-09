@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wolf-Grooming</title>
+    <link rel="stylesheet" href="style.css">  <!-- Link to css file -->
+    <script src="https://kit.fontawesome.com/c8ecb98d52.js" crossorigin="anonymous"></script>
+</head>
+
+<header>
+    <section id="header-all">
+        <div id="header" class="header-page">
+            <a href="home.html">Itim Kongsakulvatanasook</a>
+            <div>
+                <ul id="nav-bar">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="index.html">Demo Reel</a></li>
+                    <div class="portfolio-nav-wrapper">
+                        <li class="portfolio-nav"><a href="Portfolio.html">Portfolio</a></li>
+                        <div id="dropdown-wrapper">
+                            <div class="triangle"></div>
+                            <ul id="dropdown-menu">
+                                <li><a class="dropdown-list" href="SplatGarden.html">Splat Garden</a></li>
+                                <li><a class="dropdown-list" href="eufyMake.html">eufyMake UV Printer E1</a></li>
+                                <li><a class="dropdown-list" href="marble-temple.html">The Marble Temple</a></li>
+                                <li><a class="dropdown-list" href="chocolate-shop.html">Chocolate Shop</a></li>
+                                <li><a class="dropdown-list" href="waterdrop-automaton.html">Water Drop Automaton</a></li>
+                                <li><a class="dropdown-list" href="Match-tone.html">Matching Elements of Mood</a></li>
+                                <li><a class="dropdown-list" href="SU-57.html">SU-57 Modeling/Look Development</a></li>
+                                <li><a class="dropdown-list" href="match-to-live-action.html">Match To Live Action</a></li>
+                                <li><a class="dropdown-list" href="ai-style-transfer.html">AI Style Transfer Tools</a></li>
+                                <li><a class="dropdown-list" href="winterScatter-tool.html">WinterScatter Tool</a></li>
+                                <li><a class="dropdown-list" href="arnold-settings-capture.html">Arnold Settings Capture Tool</a></li>
+                                <li><a class="dropdown-list" href="silent-helper.html">The Silent Helper</a></li>
+                                <li><a class="dropdown-list" href="woodland-grave.html">The Woodland Grave</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="portfolio-nav-wrapper">
+                        <li class="portfolio-nav"><a class="active" href="Blog.html">Blog</a></li>
+                        <div id="dropdown-wrapper">
+                            <div class="triangle"></div>
+                            <ul id="dropdown-menu">
+                                <li><a class="dropdown-list" href="SCADxNYC.html">SCAD x NYC</a></li>
+                                <li><a class="dropdown-list" href="SplatGardenBlog.html">Special Project</a></li>
+                                <li><a class="dropdown-list" href="SCAD-EffectsClass-Project.html">Effects Class Project</a></li>
+                        </div>
+                    </div>
+                    <li><a href="Resume.html">Resume</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+            </div>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </div>
+    </section>
+</header>
+
+<body>
+    <section id="work-area">
+        <div id="video-wrapper">
+            <div class="breakdown">
+                <h3>Final Result</h3>
+            </div>
+            <!-- Hero carousel: auto-rotates, arrows + dots for manual control -->
+            <div class="hero-carousel" id="wolf-carousel" data-interval="4000">
+                <img class="carousel-slide is-active" src="Photos/Wolf_Grooming/Wolf_Render_0001.jpg" alt="Wolf grooming render 1">
+                <img class="carousel-slide" src="Photos/Wolf_Grooming/Wolf_Render_0002.jpg" alt="Wolf grooming render 2">
+                <img class="carousel-slide" src="Photos/Wolf_Grooming/Wolf_Render_0003.jpg" alt="Wolf grooming render 3">
+                <img class="carousel-slide" src="Photos/Wolf_Grooming/Wolf_Render_0004.jpg" alt="Wolf grooming render 4">
+                <img class="carousel-slide" src="Photos/Wolf_Grooming/Wolf_Render_0005.jpg" alt="Wolf grooming render 5">
+                <img class="carousel-slide" src="Photos/Wolf_Grooming/Wolf_Render_0006.jpg" alt="Wolf grooming render 6">
+
+                <button class="carousel-arrow carousel-prev" aria-label="Previous image"><i class="fa-solid fa-angle-left"></i></button>
+                <button class="carousel-arrow carousel-next" aria-label="Next image"><i class="fa-solid fa-angle-right"></i></button>
+
+                <button class="carousel-fullscreen" aria-label="View fullscreen">
+                    <i class="fa-solid fa-expand fs-enter"></i>
+                    <i class="fa-solid fa-compress fs-exit"></i>
+                </button>
+
+                <div class="carousel-dots"></div>
+            </div>
+
+            <div class="breakdown">
+                <h3>Breakdown</h3>
+            </div>
+
+            <div class="work-video-container">
+                <iframe src="https://player.vimeo.com/video/1253832320?h=3c72551fb2&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1"
+                frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                title="ANIM715_A05_Breakdown_V02"></iframe>
+            </div>
+            <script src="https://player.vimeo.com/api/player.js"></script>
+        </div>
+
+        <div class="work-BG">
+            <div class="work-text-wrapper">
+                <h3 class="work-title">wolf</h3>
+                <p class="work-date">Grooming with XGen in Maya</p>
+                <p class="work-date">November, 2026</p>
+
+                <p class="text-title">Process</p>
+                <p class="text-content"
+                    >This project focuses on grooming and texturing a realistic wolf. The ear fur was groomed in Maya with XGen, which made it easier to fine-tune
+                    the fur direction across the ears' more complex shapes, while the rest of the coat was created with XGen Interactive Groom. The fur was split into eight descriptions
+                    based on type and length, giving more control over each area and keeping the groom optimized. Textures were painted in Substance Painter, and the final images were rendered in Maya with Arnold.</p>
+
+                <p class="text-title">Reference</p>
+                <div class="ref-image zoomable">
+                    <img src="Photos/Wolf_Grooming/Wolf_Ref.png" alt="Wolf reference collage">
+                </div>
+
+                <p class="text-title">Fur Flow Study</p>
+                <div class="ref-image zoomable">
+                    <img src="Photos/Wolf_Grooming/Wolf_FurFlow.JPG" alt="Fur flow direction drawn over wolf reference">
+                </div>
+
+                <div id="image-lightbox">
+                    <img src="" alt="">
+                </div>
+
+                <p class="text-content"
+                    ><strong>Model:</strong> Wolf Sculpt from TurboSquid, https://www.turbosquid.com/3d-models/wolf-3d-model-1445791</p>
+
+                <p class="software">Maya | XGen | XGen Interactive Groom | Substance Painter | Arnold</p>
+            </div>
+
+            <div class="next-back-wrapper">
+                <a href="woodland-grave.html">
+                    <button class="btn3"><i class="fa-solid fa-angle-left"></i></button>
+                </a>
+                <a href="SplatGarden.html">
+                    <button class="btn3"><i class="fa-solid fa-angle-right"></i></button>
+                </a>                
+            </div>
+        </div>
+    </section>
+
+    <section id="get-in-touch" class="section-p1">
+        <h3 class="feedback-title">Always open to constructive feedback!</h3>
+        <form class="form" id="marble-temple-feedback" name="submit-to-google-sheet" action="https://script.google.com/macros/s/AKfycbwuqYpqd0arHNhoGyGINaxnuB90-3-8krHT-W_DBVzN48E1VAAGh_oW3KTm-TbrPjAM/exec" method="post">
+            <div id="input">
+                <div id="name-email">
+                    <input type="text" name="Name" placeholder="Name..." required>
+                    <input type="email" name="Email" placeholder="Email..." required>
+                </div>
+                <div id="message">
+                    <textarea name="Message" placeholder="Message..."></textarea>
+                </div>
+            </div>
+            <div id="submit">
+                <button class="btn2" type="submit" class="btn">Submit</button>
+            </div>
+            <span id="msg" style="display:none;"></span>
+        </form>
+    </section>
+</body>
+
+<div id="scroll-up">
+  <a href="#work-area" title="Back to Top">
+    <i class="fa-solid fa-angles-up"></i>
+  </a>
+</div>  
+ 
+<footer id="footer">
+    <div id="footer-icon">
+        <button class="footer-btn"><a href="https://www.linkedin.com/in/itim-kongsakulvatanasook/"><i class="fa-brands fa-linkedin-in"></i></a></button>
+        <button class="footer-btn"><a href="mailto:mkongs20@student.scad.edu"><i class="fa-solid fa-envelope"></i></a></button>
+    </div>
+    <div id="footer-name">
+        <h5>Itim Kongsakulvatanasook<h5>
+    </div>
+</footer>
+
+</html>
+
+<script src="script.js"></script>
